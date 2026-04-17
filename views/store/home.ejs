@@ -1,0 +1,67 @@
+<%- include("../partials/head") %>
+<link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+<%- include('../partials/header') %>
+
+<!-- HERO SECTION -->
+<div class="hero">
+  <h1>Find Your Next Stay</h1>
+  <p>Book unique places to stay around the world</p>
+
+  <!-- SEARCH BAR -->
+  <div class="search-bar">
+    <input type="text" placeholder="Where to?" />
+    <input type="date" />
+    <input type="number" placeholder="Guests" min="1" />
+
+    <!-- Pets Allowed Toggle -->
+    <div class="toggle-container">
+      <label>Pets Allowed</label>
+      <label class="switch">
+        <input type="checkbox" />
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+</div>
+
+<!-- 🟢 MOVE OUTSIDE — HOMES LIST -->
+<div class="homes-container">
+
+  <% registerhome.forEach(home => { %>
+    <div class="home-card">
+
+      <img src="<%= home.imageUrl %>" alt="<%= home.name %>" />
+
+      <h3><%= home.name %></h3>
+      <p>₹<%= home.price %> / night</p>
+      <p><%= home.address %></p>
+      <p>⭐ <%= home.rating %></p>
+
+     
+      <button>Book</button>
+
+    </div>
+  <% }) %>
+
+</div>
+
+<!-- OLD TEST LIST — remove if not needed -->
+<!--
+<ul>
+  <% registerhome.forEach(home =>{ %>
+    <li><%= home.name %></li>
+  <% }) %>
+</ul>
+-->
+
+<script>
+  // favourite functions...
+</script>
+
+</body>
+</html>
+

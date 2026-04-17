@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Your Favourite Homes</title>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #fafafa;
+      padding: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+
+    .homes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .home-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .home-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .info {
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Your Favourite Homes ❤️</h1>
+
+<div class="homes-grid" id="favContainer"></div>
+
+<script>
+  const favs = JSON.parse(localStorage.getItem("favourites")) || [];
+  const container = document.getElementById("favContainer");
+
+  if (favs.length === 0) {
+    container.innerHTML = "<h2 style='text-align:center;'>No favourites yet 😢</h2>";
+  } else {
+    favs.forEach(home => {
+      container.innerHTML += `
+        <div class="home-card">
+          <img src="${home.img}" />
+          <div class="info">
+            <h3>${home.title}</h3>
+            <p>${home.price}</p>
+          </div>
+        </div>
+      `;
+    });
+  }
+</script>
+
+</body>
+</html>

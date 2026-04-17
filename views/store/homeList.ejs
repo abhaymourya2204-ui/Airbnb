@@ -1,0 +1,32 @@
+<%- include("../partials/head") %>
+<link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+
+<%- include('../partials/header') %>
+
+<!-- 🟢 MOVE OUTSIDE — HOMES LIST -->
+<div class="homes-container">
+
+  <% registerhome.forEach(home => { %>
+    <div class="home-card">
+
+      <img src="<%= home.imageUrl %>" alt="<%= home.name %>" />
+
+      <h3><%= home.name %></h3>
+      <p>₹<%= home.price %> / night</p>
+      <p><%= home.address %></p>
+      <p>⭐ <%= home.rating %></p>
+
+      <a href="/home/<%= home.id %>" class="detail-btn">View Details</a>
+      <button>Book</button>
+
+    </div>
+  <% }) %>
+
+</div>
+
+</body>
+</html>
+

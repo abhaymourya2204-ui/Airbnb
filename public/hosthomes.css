@@ -1,0 +1,101 @@
+/* GRID CONTAINER */
+.homes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+/* CARD */
+.home-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 8px 30px rgba(0,0,0,0.18);
+}
+
+/* IMAGE */
+.home-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* CARD CONTENT */
+.card-body {
+  padding: 16px 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.card-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.card-price {
+  font-size: 16px;
+  font-weight: 500;
+  color: #ff385c;
+}
+
+.card-location,
+.card-guests {
+  font-size: 14px;
+  color: #555;
+  margin-top: 3px;
+}
+
+/* BOOKING BUTTON */
+.card-btn {
+  width: 100%;
+  margin-top: 18px;
+  background: #111;
+  color: white;
+  padding: 12px 0;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  transition: background 0.2s ease;
+}
+
+.card-btn:hover {
+  background: #000;
+}
+
+h2{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.edit-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #ff385c, #ff5a6e);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(255, 56, 92, 0.3);
+}
+
+.edit-btn:hover {
+  background: linear-gradient(135deg, #e03150, #ff385c);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(255, 56, 92, 0.45);
+}
+
+.edit-btn:active {
+  transform: scale(0.96);
+}

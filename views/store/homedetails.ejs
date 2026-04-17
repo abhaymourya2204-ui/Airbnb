@@ -1,0 +1,54 @@
+
+<%- include("../partials/head") %>
+<link rel="stylesheet" href="/header.css">
+</head>
+
+<body>
+
+<%- include('../partials/header') %>
+
+<h1>Welcome to HomeDetails Page</h1>
+<div class="details-wrapper">
+
+  <!-- LEFT: IMAGE -->
+  <div class="details-image">
+    <img src="<%= home.imageUrl %>" alt="<%= home.name %>">
+  </div>
+
+  <!-- RIGHT: DETAILS -->
+  <div class="details-info">
+    <h3 class="details-title">Details of</h3>
+
+    <div class="info-row">
+      <span class="label">Description</span>
+      <span class="value"><%= home.description || "Not provided" %></span>
+    </div>
+
+    <div class="info-row">
+      <span class="label">Location</span>
+      <span class="value"><%= home.address %></span>
+    </div>
+
+    <div class="info-row">
+      <span class="label">Price</span>
+      <span class="value price">₹<%= home.price %> / night</span>
+    </div>
+
+    <div class="info-row">
+      <span class="label">Rating</span>
+      <span class="value rating">★ <%= home.rating %> / 5</span>
+
+        <button class="book-btn" style="margin-top: 20px; padding: 12px 30px; background-color: #ff5a5f; color: white; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; transition: background-color 0.3s;">Book</button>
+     
+  </div>
+
+</div>
+
+</div>
+
+
+
+
+
+</body>
+</html>

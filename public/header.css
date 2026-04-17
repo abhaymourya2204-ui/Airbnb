@@ -1,0 +1,142 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HEADER */
+header {
+  width: 100%;
+}
+
+/* NAVBAR */
+.navbar {
+  background: linear-gradient(90deg, #ff385c, #ff5a5f);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 50px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: lowercase;
+  cursor: pointer;
+}
+
+/* NAV ITEMS */
+.nav-items {
+  display: flex;
+  gap: 28px;
+}
+
+/* NAV LINKS */
+.nav-items a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  position: relative;
+  padding: 6px 0;
+  transition: color 0.3s ease;
+}
+
+/* UNDERLINE HOVER EFFECT */
+.nav-items a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0%;
+  height: 2px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+.nav-items a:hover::after {
+  width: 100%;
+}
+
+.nav-items a:hover {
+  color: #ffecec;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  .nav-items {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 10px;
+  }
+}
+.details-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  display: flex;
+  gap: 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* IMAGE */
+.details-image img {
+  width: 320px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* RIGHT SIDE */
+.details-info {
+  flex: 1;
+}
+
+.details-title {
+  color: red;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* ROWS */
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.label {
+  font-weight: 500;
+  color: #555;
+}
+
+.value {
+  color: #333;
+}
+
+.price {
+  color: green;
+  font-weight: 600;
+}
+
+.rating {
+  color: #f4b400;
+  font-weight: 600;
+}

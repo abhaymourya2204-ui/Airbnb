@@ -1,0 +1,64 @@
+    
+    <%- include('../partials/head') %>
+    <link rel="stylesheet" href="/home.css">
+    <link rel="stylesheet" href="/addhome.css" />
+  </head>
+  <body>
+    <!-- <header></header> -->
+    <%- include('../partials/header') %>
+
+    <div class="form-container">
+      <h2>Edit Your Home on AirBnB</h2>
+
+     <form action="/host/edit" method="POST">
+
+  <!-- REQUIRED -->
+  <input type="hidden" name="id" value="<%= home.id %>">
+
+  <input
+    type="text"
+    name="name"
+    value="<%= home.name %>"
+    placeholder="Enter your House Name"
+    required
+  />
+
+  <input
+    type="number"
+    name="price"
+    value="<%= home.price %>"
+    placeholder="Price Per Night"
+    required
+  />
+
+  <input
+    type="text"
+    name="address"
+    value="<%= home.address %>"
+    placeholder="Location"
+    required
+  />
+
+  <input
+    type="number"
+    name="rating"
+    value="<%= home.rating %>"
+    placeholder="Rating (1–5)"
+  />
+
+  <input
+    type="text"
+    name="imageUrl"
+    value="<%= home.imageUrl %>"
+    placeholder="Enter Photo URL"
+  />
+
+  <!-- ⚠️ textarea is DIFFERENT -->
+  <textarea name="description"><%= home.description %></textarea>
+
+  <button type="submit">Update Home</button>
+</form>
+
+    </div>
+  </body>
+</html>
